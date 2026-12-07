@@ -21,7 +21,7 @@ HR / OS includes **16:9, 4:3, and 1:1** background variants where available. It 
 
 *Game Boy Tetris fan art from HR / OS 1.3.0. These are launcher backgrounds, not screenshots, official cover art, or included games.*
 
-**What we checked:** We tested widescreen output and the two-panel layout on the [AYN Thor](https://hardwareranked.com/devices/thor), including artwork up top and the system and game lists below. We checked the **4:3 layout** across three console shelves in pre-release testing. On the [Retroid Pocket Classic](https://www.goretroid.com/products/retroid-pocket-classic), whose screen is nearly square, we verified that the **1:1 backgrounds** loaded at full artwork resolution without stretching. The launcher’s artwork shape is separate from the aspect ratio a game runs at.
+**What we checked:** On the [AYN Thor](https://hardwareranked.com/devices/thor), we verified widescreen PS2 gameplay and the optional two-panel library: artwork on top, system and game lists below. On the [Retroid Pocket Nova](https://hardwareranked.com/devices/retroid-pocket-nova), the **4:3 layout** passed pre-release checks across three console shelves. On the nearly square [Retroid Pocket Classic](https://hardwareranked.com/devices/retroid-pocket-classic), we verified that the **1:1 backgrounds** loaded at full artwork resolution without stretching. The launcher’s artwork shape is separate from the aspect ratio a game runs at.
 
 **How we picked the art:** We started with standout games for each system, using Metacritic rankings where they offered useful coverage and published best-of lists for older or less-documented systems. Those picks inspired illustrated fan scenes for the rotating backgrounds rather than copies of official box covers. *Tetris* shows how the same scene fits all three shapes. If you want a different look, use **Options → Customize system artwork** to add your own.
 
@@ -60,12 +60,12 @@ These are representative results, **not** a promise that all games work or that 
 
 | System | What worked in testing |
 | --- | --- |
-| PlayStation 2 | On the [AYN Thor](https://hardwareranked.com/devices/thor), the signed 1.3.0 build ran live gameplay in *Soulcalibur III* at 16:9 using the game’s own widescreen setting. |
-| Nintendo DS | Physical dual-screen play, lower-screen touch, and controller-based layout switching on Thor in pre-release testing. A separate test on a Retroid Pocket Nova Lite also played successfully. |
-| Nintendo 3DS | Gameplay with physical controls on Thor and on Retroid Pocket Duo Lite in pre-release testing. The Duo Lite needed the one-time controller setup. |
+| PlayStation 2 | The signed 1.3.0 build ran live gameplay in *Soulcalibur III* at 16:9 using the game’s own widescreen setting. |
+| Nintendo DS | Pre-release checks passed for physical dual-screen play, lower-screen touch, and switching layouts with the controller. |
+| Nintendo 3DS | Physical controls worked on the [Retroid Pocket Duo Lite](https://hardwareranked.com/devices/pocket-duo-lite) after the one-time controller setup in pre-release testing. |
 | GameCube and Wii | Earlier hardware tests included a live race in *Mario Kart: Double Dash!!* (GameCube), and gameplay in *Super Mario Galaxy* and *Super Paper Mario* (Wii). Wii motion and pointer requirements vary by game. |
-| Original Xbox | *Crimson Skies* reached live flight in earlier handheld QA via hakuX. Some handheld and graphics-driver combinations still show a black screen. This is original Xbox, not Xbox 360. |
-| Other retro systems | Earlier physical-device tests included NES, Nintendo 64, Game Boy, Game Boy Advance, Master System, Game Gear, Dreamcast, Neo Geo Pocket, Neo Geo Pocket Color, PlayStation, and PSP. These are spot checks, not a full game-by-game compatibility list. |
+| Original Xbox | *Crimson Skies* reached live flight via hakuX on the [AYN Odin 3](https://hardwareranked.com/devices/odin-3) in pre-release testing. Some handheld and graphics-driver combinations still show a black screen. This is original Xbox, not Xbox 360. |
+| Other retro systems | Earlier physical-device tests included NES, Nintendo 64, Game Boy, Game Boy Advance, Master System, Game Gear, Dreamcast, Neo Geo Pocket, Neo Geo Pocket Color, PlayStation, and PSP. We also verified Game Boy Advance artwork rotation and measured 3× fast-forward in mGBA on the [Retroid Pocket 6](https://hardwareranked.com/devices/pocket-6) in pre-release testing. These are spot checks, not a full game-by-game compatibility list. |
 
 **PS2 setup:** HR / OS downloads the [PCEE2 core](https://docs.libretro.com/library/pcee2/) from Libretro on request; neither the PS2 core binary nor a PS2 BIOS is bundled. Provide your own lawfully obtained BIOS. For games with native widescreen, turn on 16:9 in the game, then long-press the game in HR / OS and choose **PS2 display aspect**. Original aspect is available for games that don’t support widescreen.
 
