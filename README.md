@@ -92,3 +92,9 @@ The [1.3.0 release](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.
 ## More from Hardware Ranked
 
 [HardwareRanked.com](https://hardwareranked.com/) compares gaming handhelds using specs, rankings, and community ratings. [Compare devices](https://hardwareranked.com/devices), [search by the games or consoles you want to play](https://hardwareranked.com/games-consoles), or [read the latest handheld news and guides](https://hardwareranked.com/news).
+
+## AI use
+
+We used AI tools to help create some of the illustrated fan-art backgrounds and to assist with parts of development, testing, and documentation. Hardware Ranked chose what to build and what to ship. The compatibility results above come from hands-on checks on real hardware, with pre-release checks labeled separately.
+
+HR / OS also builds on the emulator projects credited above. Their code, licenses, and attribution are separate from our use of AI. The fan art is not official game artwork and does not imply endorsement.
