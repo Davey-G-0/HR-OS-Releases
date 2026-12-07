@@ -20,6 +20,26 @@
 
 The public APK installs separately from older private test builds. Back up saves before removing a test build.
 
+## Controls and shortcuts
+
+**L3 / R3** means clicking the left / right analog stick in, not moving it. Use both buttons on the same controller. These are the HR / OS defaults; your own RetroArch remaps or standalone emulator settings can differ.
+
+| What you want to do | Shortcut |
+| --- | --- |
+| **Fast-forward** in supported RetroArch games | Hold **Select** and tap **Start**. Repeat to return to normal speed. New default configurations use a 3× cap; actual speed depends on the game and device. You can bind a spare button under **Options → Controller shortcuts & save states → Shortcut settings → Fast-forward controls**. |
+| **Return to your library** from a RetroArch game | Hold **L3 + R3** for **3 seconds**, then choose **Exit Game**. With no stick clicks, the default fallback is to hold **Start** for **2 seconds**. **Android Back** also opens the in-game menu on the integrated routes. The shortcut opens the menu; it doesn’t quit immediately. |
+| **Return to your library** from embedded Nintendo 3DS | Hold **L3 + R3** for **3 seconds** during play to close the game and return to the shelf you launched it from. This one exits directly, so save your progress first. |
+| **Return to your library** from embedded original Xbox | Click **L3 + R3** together, or use **Android Back**, to open the game menu. Choose **Exit to HR / OS**. |
+
+### System-specific controls and extras
+
+- **Nintendo DS (melonDS DS):** **R2** cycles to the next screen layout; **L2** goes to the previous one. No triggers? Hold **Select** and press **R1** or **L1** instead. From **Split**, one press of **R2** switches to a large top screen; keep cycling for touchscreen-only, stacked, side-by-side, and large/small layouts. Split uses both physical panels on compatible handhelds, with DS touch input on the lower screen. Change this in **Options → Controls → Nintendo DS screens**. In 1.3.0, **L2 goes to the previous layout**, rather than only swapping the two screens as it did in some earlier builds.
+- **Nintendo 3DS (Azahar):** Use **Options → Controller Setup (3DS)** to map physical buttons and sticks if auto-mapping misses your handheld. The wizard saves the mapping for that controller. The on-screen gamepad hides by default when a confirmed controller profile is available; the game’s touchscreen still works.
+- **Wii (Dolphin):** HR / OS selects controller profiles for known titles, such as **Wii Remote + Nunchuk** for *Super Mario Galaxy* and *Metroid Prime 3*, **sideways Wii Remote** for *Super Paper Mario* and *New Super Mario Bros. Wii*, and **Classic Controller** for *Mario Kart Wii* and *Super Smash Bros. Brawl*. Other titles may use a regular Wii Remote profile. Your own remaps take priority; games that depend on motion or a pointer can still need adjustments.
+- **GameCube, PlayStation/PS2/PSP, Dreamcast, and other RetroArch-based systems:** These share the RetroArch menu and fast-forward shortcuts above where supported. The Quick Menu offers save/load states on compatible cores. For supported PS2 games, the per-game **PS2 display aspect** setting also lets you use native 16:9.
+- **Original Xbox (hakuX):** The in-game menu offers touch controls, controller selection, and save/load states when available. The RetroArch fast-forward shortcut does not apply to hakuX or embedded Azahar.
+- **Android Apps and standalone emulators:** These use their own controls. For RetroArch games on a device without a built-in controller, enable the on-screen gamepad in **Options → Controls → Touchscreen controls**.
+
 ## What we've tested
 
 These are representative results, **not** a promise that all games work or that every display, controller, and graphics driver behaves the same. A system shelf or artwork on its own doesn’t mean that system has a tested emulator route.
