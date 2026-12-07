@@ -11,6 +11,20 @@
 - **Keep the rest of Android in reach.** The **Android Apps** shelf opens installed apps, including Files and Settings. Setting HR / OS as Home is optional.
 - **Update without starting over.** Use **Options → Check for Updates** to look for a newer stable release. Android still asks before installing it.
 
+## Screen shapes and artwork
+
+HR / OS includes **16:9, 4:3, and 1:1** background variants where available. It picks the closest shape for the artwork area and scales it proportionally, so a screen between ratios may crop a little at the edges instead of stretching the image.
+
+| 16:9 · Widescreen | 4:3 · Classic | 1:1 · Square |
+| :---: | :---: | :---: |
+| <img src="docs/artwork/tetris-16x9.webp" alt="16:9 Tetris fan art: colorful falling blocks over a city skyline" width="320"> | <img src="docs/artwork/tetris-4x3.webp" alt="4:3 framing of the same Tetris fan art" width="240"> | <img src="docs/artwork/tetris-1x1.webp" alt="Square framing of the same Tetris fan art" width="180"> |
+
+*Game Boy Tetris fan art from HR / OS 1.3.0. These are launcher backgrounds, not screenshots, official cover art, or included games.*
+
+**What we checked:** We tested widescreen output and the two-panel layout on the [AYN Thor](https://hardwareranked.com/devices/thor), including artwork up top and the system and game lists below. We checked the **4:3 layout** across three console shelves in pre-release testing. On the [Retroid Pocket Classic](https://www.goretroid.com/products/retroid-pocket-classic), whose screen is nearly square, we verified that the **1:1 backgrounds** loaded at full artwork resolution without stretching. The launcher’s artwork shape is separate from the aspect ratio a game runs at.
+
+**How we picked the art:** We started with standout games for each system, using Metacritic rankings where they offered useful coverage and published best-of lists for older or less-documented systems. Those picks inspired illustrated fan scenes for the rotating backgrounds rather than copies of official box covers. *Tetris* shows how the same scene fits all three shapes. If you want a different look, use **Options → Customize system artwork** to add your own.
+
 ## Install and start playing
 
 1. Use an **ARM64 handheld or phone running Android 10 or later**. On the [release page](https://github.com/Davey-G-0/HR-OS-Releases/releases/latest), open **Assets** and choose the **Android APK**, not GitHub’s automatically generated source ZIP.
