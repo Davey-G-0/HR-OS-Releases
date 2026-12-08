@@ -80,6 +80,8 @@ These are representative results, **not** a promise that all games work or that 
 | [PCEE2 upstream source](https://github.com/WizzardSK/pcee2-libretro) | Separate PS2 core downloaded from Libretro, not an embedded HR / OS fork. |
 | [AndroidX](https://developer.android.com/jetpack/androidx), [SDL](https://github.com/libsdl-org/SDL), [FEX](https://github.com/FEX-Emu/FEX), and other dependencies | Supporting libraries and runtime components. See the notices for the exact shipped versions, attributions, and applicable terms. |
 
+**In development: Xbox 360.** We’re evaluating [Xendroid+](https://github.com/phforner0/Xendroid-Plus) and its [Xenia](https://github.com/xenia-project/xenia) core for built-in Xbox 360 support. This is not included in the current HR / OS download. Original Xbox support through hakuX is separate.
+
 The [1.3.0 release](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0) has the [matching source and build inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/HR-OS-Android-1.3.0-Source.tar.gz), [separate artwork inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/HR-OS-Android-1.3.0-Artwork-Inputs.tar), and [third-party notices](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/THIRD-PARTY-NOTICES.md). Start with `BUILD.md` in the source archive. Original copyright and license terms are included there and apply to their respective components. GitHub’s auto-generated source ZIP is **not** the matching source archive for the APK.
 
 ## Legal and attribution
