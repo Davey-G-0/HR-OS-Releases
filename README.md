@@ -86,6 +86,14 @@ The [1.3.0 release](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.
 
 ## Legal and attribution
 
+### Recomps and Xbox 360 (V1.4 testing)
+
+- **Recomps catalog.** The HR / OS gallery is our own Android interface. It reads the public [RecompLauncher Android catalog](https://recomplauncher.com/android) and displays catalog listings and artwork; it does not bundle RecompLauncher, its launcher code, or games. Opening or refreshing the gallery requests catalog data and artwork from the catalog service. The gallery does not send your local game files, saves, or installed-app list to that service.
+- **Recomp downloads.** Only the ports HR / OS has independently verified can be downloaded in-app. Each APK comes directly from its project’s release, is installed as a separate app with Android’s confirmation, and retains its developer’s license and requirements. A listing is not an endorsement or a license to use the underlying game or artwork. Some ports require your own copy of the game.
+- **Xbox 360 testing.** The test build integrates a modified [Xendroid+](https://github.com/phforner0/Xendroid-Plus/tree/55120644dc243ca9f84b6f54d0810648134831c4) core derived from Xenia. Xendroid+’s own changes are licensed AGPL-3.0-or-later; see the [pinned third-party notices](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/THIRD-PARTY-NOTICES.md) for Xenia and the native dependencies, including GPL-3.0-or-later LSFG code. The upstream links are attribution, not the corresponding source for a modified HR / OS APK. Xbox 360 is not in the current stable download. Original Xbox support uses hakuX. Xbox and Xbox 360 are Microsoft trademarks; there is no affiliation or endorsement.
+
+### General notices
+
 - **Bring your own files.** No commercial ROMs or disc images, proprietary BIOS, or firmware dumps are supplied. Use only files you have the right to use. HR / OS does not provide links to download commercial games or proprietary BIOS.
 - **Identification only, no endorsement.** Console, game, and emulator names and logos identify and categorize their respective systems or projects. All logos and trademarks belong to their respective owners. Hardware Ranked and HR / OS are independent and are not affiliated with, sponsored by, or endorsed by those owners or upstream emulator projects.
 - **Artwork and code are separate.** The app includes fan artwork. Software licenses do not grant rights to third-party artwork, characters, or trademarks. The separate artwork archive does not change the rights that apply to those assets.
