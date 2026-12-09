@@ -4,6 +4,8 @@
 
 **[Download the latest stable APK](https://github.com/Davey-G-0/HR-OS-Releases/releases/latest)** · [Browse handheld rankings and specs](https://hardwareranked.com/devices) · [Find a handheld for your games](https://hardwareranked.com/games-consoles)
 
+**[Read the HR / OS Player Handbook (PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)** for v1.3 setup, controller shortcuts, and troubleshooting.
+
 ## What you can do
 
 - **Build your library from one folder.** Import games from internal storage or an SD card and browse them by console. Fetch box art where available, then navigate with your D-pad or touchscreen. Import can also find local APK files for Android to install with your confirmation.
