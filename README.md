@@ -4,13 +4,15 @@
 
 **[Download the latest stable APK](https://github.com/Davey-G-0/HR-OS-Releases/releases/latest)** · [Browse handheld rankings and specs](https://hardwareranked.com/devices) · [Find a handheld for your games](https://hardwareranked.com/games-consoles)
 
-**[Read the HR / OS Player Handbook (PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)** for v1.3 setup, controller shortcuts, and troubleshooting.
+**Current stable: HR / OS 1.4.0.** [See what's new in 1.4](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0) · [Player Handbook (v1.3 PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)
 
 ## What you can do
 
 - **Build your library from one folder.** Import games from internal storage or an SD card and browse them by console. Fetch box art where available, then navigate with your D-pad or touchscreen. Import can also find local APK files for Android to install with your confirmation.
 - **Give both screens a job.** On compatible dual-screen handhelds, put artwork and logos up top while browsing systems and games below. Nintendo DS supports cycling layouts with controller shortcuts, including single-screen layouts. Nintendo 3DS supports one-time controller mapping if automatic mapping misses your buttons.
 - **Keep the rest of Android in reach.** The **Android Apps** shelf opens installed apps, including Files and Settings. Setting HR / OS as Home is optional.
+- **Discover Android recompilations.** Open **Recomps → Browse** for a full-screen catalog with covers and filters. Select verified ports can download in HR / OS; other listings open the publisher’s page. Android asks before installing each port as a separate app.
+- **Make the shelves yours.** Switch between Fan Art Games and Fan Art Consoles, import a theme, create personal shelves, or reorder several shelves before saving.
 - **Update without starting over.** Use **Options → Check for Updates** to look for a newer stable release. Android still asks before installing it.
 
 ## Screen shapes and artwork
@@ -34,7 +36,7 @@ HR / OS includes **16:9, 4:3, and 1:1** background variants where available. It 
 3. Open **HR / OS → Import** and select your games folder. If Android won’t let you select the SD card root, select a folder inside it, such as **Emulation**.
 4. Enable **Dual-screen handheld** in setup if applicable. For 3DS, use **Options → Controller Setup (3DS)** if your built-in controls don’t map automatically.
 
-The public APK installs separately from older private test builds. Back up saves before removing a test build.
+If you already have the public 1.3 release, install 1.4 over it without uninstalling to keep your library and saves. The public APK installs separately from older private test builds. Back up saves before removing a test build.
 
 ## Controls and shortcuts
 
@@ -67,6 +69,7 @@ These are representative results, **not** a promise that all games work or that 
 | Nintendo 3DS | Physical controls worked on the [Retroid Pocket Duo Lite](https://hardwareranked.com/devices/pocket-duo-lite) after the one-time controller setup in pre-release testing. |
 | GameCube and Wii | Earlier hardware tests included a live race in *Mario Kart: Double Dash!!* (GameCube), and gameplay in *Super Mario Galaxy* and *Super Paper Mario* (Wii). Wii motion and pointer requirements vary by game. |
 | Original Xbox | *Crimson Skies* reached live flight via hakuX on the [AYN Odin 3](https://hardwareranked.com/devices/odin-3) in pre-release testing. Some handheld and graphics-driver combinations still show a black screen. This is original Xbox, not Xbox 360. |
+| Xbox 360 | *Skate 3* reached live gameplay and returned to the library on the Odin 3 Portal in pre-release testing. Xbox 360 is experimental; see the [1.4 release notes](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0) for known limitations. |
 | Other retro systems | Earlier physical-device tests included NES, Nintendo 64, Game Boy, Game Boy Advance, Master System, Game Gear, Dreamcast, Neo Geo Pocket, Neo Geo Pocket Color, PlayStation, and PSP. We also verified Game Boy Advance artwork rotation and measured 3× fast-forward in mGBA on the [Retroid Pocket 6](https://hardwareranked.com/devices/pocket-6) in pre-release testing. These are spot checks, not a full game-by-game compatibility list. |
 
 **PS2 setup:** HR / OS downloads the [PCEE2 core](https://docs.libretro.com/library/pcee2/) from Libretro on request; neither the PS2 core binary nor a PS2 BIOS is bundled. Provide your own lawfully obtained BIOS. For games with native widescreen, turn on 16:9 in the game, then long-press the game in HR / OS and choose **PS2 display aspect**. Original aspect is available for games that don’t support widescreen.
@@ -79,22 +82,21 @@ These are representative results, **not** a promise that all games work or that 
 | [melonDS DS 1.4.0](https://github.com/JesseTG/melonds-ds) | Embedded and modified for DS controller shortcuts and physical second-screen support. |
 | [Azahar 2127.1](https://github.com/azahar-emu/azahar/tree/2127.1) | Embedded and modified for 3DS launching and controller setup. |
 | [hakuX 1.3.0](https://github.com/rfandango/hakuX/tree/v1.3.0) | Embedded with HR / OS Android integration for original Xbox. |
+| [Xendroid+](https://github.com/phforner0/Xendroid-Plus) / [Xenia](https://github.com/xenia-project/xenia) | Embedded and modified for experimental Xbox 360 support, separate from original Xbox through hakuX. Compatibility varies by game, device, and driver. |
 | [PCEE2 upstream source](https://github.com/WizzardSK/pcee2-libretro) | Separate PS2 core downloaded from Libretro, not an embedded HR / OS fork. |
 | [AndroidX](https://developer.android.com/jetpack/androidx), [SDL](https://github.com/libsdl-org/SDL), [FEX](https://github.com/FEX-Emu/FEX), and other dependencies | Supporting libraries and runtime components. See the notices for the exact shipped versions, attributions, and applicable terms. |
 
-**In development: Xbox 360.** We’re evaluating [Xendroid+](https://github.com/phforner0/Xendroid-Plus) and its [Xenia](https://github.com/xenia-project/xenia) core for built-in Xbox 360 support. This is not included in the current HR / OS download. Original Xbox support through hakuX is separate.
-
-The [1.3.0 release](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0) has the [matching source and build inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/HR-OS-Android-1.3.0-Source.tar.gz), [separate artwork inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/HR-OS-Android-1.3.0-Artwork-Inputs.tar), and [third-party notices](https://github.com/Davey-G-0/HR-OS-Releases/releases/download/v1.3.0/THIRD-PARTY-NOTICES.md). Start with `BUILD.md` in the source archive. Original copyright and license terms are included there and apply to their respective components. GitHub’s auto-generated source ZIP is **not** the matching source archive for the APK.
+For **1.4.0 corresponding source**, open the [1.4.0 release assets](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0#assets), download `HR-OS-Android-1.4.0-Source-Supplement.tar.gz`, and start with its `BUILD.md`. It lists the required archives, including the [1.3.0 base inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0), and explains how to build and sign your own APK. The source set contains applicable licenses, notices, and build scripts. GitHub’s automatically generated source ZIP is not the corresponding source for the APK.
 
 ## Legal and attribution
 
-### Recomps and Xbox 360 (V1.4 testing)
+### Recomps and Xbox 360
 
-**V1.4 frontend source.** HR / OS is keeping the built-in Xbox 360 host in the same APK. Original Hardware Ranked frontend contributions in the V1.4 source distribution use [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html); the original HR / OS Xbox 360 host uses [AGPL-3.0-or-later](https://www.gnu.org/licenses/agpl-3.0.html). Upstream components retain their applicable licenses. These software terms do not grant rights to third-party artwork, game files, or trademarks. The matching V1.4 source and APK are not yet published; the [V1.3.0 release](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0) remains stable.
+**V1.4 frontend source.** HR / OS is keeping the built-in Xbox 360 host in the same APK. Original Hardware Ranked frontend contributions in the V1.4 source distribution use [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html); the original HR / OS Xbox 360 host uses [AGPL-3.0-or-later](https://www.gnu.org/licenses/agpl-3.0.html). Upstream components retain their applicable licenses. These software terms do not grant rights to third-party artwork, game files, or trademarks.
 
 - **Recomps catalog.** The HR / OS gallery is our own Android interface. It reads the public [RecompLauncher Android catalog](https://recomplauncher.com/android) and displays catalog listings and artwork; it does not bundle RecompLauncher, its launcher code, or games. Opening or refreshing the gallery requests catalog data and artwork from the catalog service. The gallery does not send your local game files, saves, or installed-app list to that service.
 - **Recomp downloads.** Only the ports HR / OS has independently verified can be downloaded in-app. Each APK comes directly from its project’s release, is installed as a separate app with Android’s confirmation, and retains its developer’s license and requirements. A listing is not an endorsement or a license to use the underlying game or artwork. Some ports require your own copy of the game.
-- **Xbox 360 testing.** The test build integrates a modified [Xendroid+](https://github.com/phforner0/Xendroid-Plus/tree/55120644dc243ca9f84b6f54d0810648134831c4) core derived from Xenia. Xendroid+’s own changes are licensed [AGPL-3.0-or-later](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/LICENSE); see the [upstream build guide](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/BUILD.md) and the [pinned third-party notices](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/THIRD-PARTY-NOTICES.md) for Xenia and the native dependencies, including GPL-3.0-or-later LSFG code. The upstream links are attribution, not the corresponding source for a modified HR / OS APK. Xbox 360 is not in the current stable download. Original Xbox support uses hakuX. Xbox and Xbox 360 are Microsoft trademarks; there is no affiliation or endorsement.
+- **Xbox 360 (experimental).** The 1.4 release integrates a modified [Xendroid+](https://github.com/phforner0/Xendroid-Plus/tree/55120644dc243ca9f84b6f54d0810648134831c4) core derived from Xenia. Xendroid+’s own changes are licensed [AGPL-3.0-or-later](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/LICENSE); see the [upstream build guide](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/BUILD.md) and the [pinned third-party notices](https://github.com/phforner0/Xendroid-Plus/blob/55120644dc243ca9f84b6f54d0810648134831c4/THIRD-PARTY-NOTICES.md) for Xenia and the native dependencies, including GPL-3.0-or-later LSFG code. The upstream links are attribution, not the corresponding source for a modified HR / OS APK. Original Xbox support uses hakuX. Xbox and Xbox 360 are Microsoft trademarks; there is no affiliation or endorsement.
 
 ### General notices
 
