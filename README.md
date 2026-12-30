@@ -4,7 +4,14 @@
 
 **[Download the latest stable APK](https://github.com/Davey-G-0/HR-OS-Releases/releases/latest)** · [Browse handheld rankings and specs](https://hardwareranked.com/devices) · [Find a handheld for your games](https://hardwareranked.com/games-consoles)
 
-**Current stable: HR / OS 1.4.0.** [See what's new in 1.4](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0) · [Player Handbook (v1.3 PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)
+**Current stable: HR / OS 1.5.0.** [See what's new in 1.5](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.0) · [Player Handbook (v1.3 PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)
+
+## 1.5 release highlights
+
+- **RecompLauncher:** Browse the Android recomp catalog with covers and filters from the Recomps shelf. Verified separate port downloads still require Android's installation confirmation.
+- **Menus and controls:** D-pad system selection, L1/R1 shelf switching, supported aspect-ratio options, original Xbox settings, and Xbox 360 session volume/display fit through Android Back.
+- **Library & Artwork:** Rescan Library Preview with live counts and Cancel; Check Emulator Files; Start Fresh and Return to Previous Setup.
+- **PC Games and Component Updates:** Shortcuts to DroidDeck, GameNative and Winlator; bundled components update with HR / OS. For DroidDeck, use the [official website](https://droid-deck.dev/) for downloads if the 1.5.0 shortcut is unavailable.
 
 ## What you can do
 
@@ -36,7 +43,7 @@ HR / OS includes **16:9, 4:3, and 1:1** background variants where available. It 
 3. Open **HR / OS → Import** and select your games folder. If Android won’t let you select the SD card root, select a folder inside it, such as **Emulation**.
 4. Enable **Dual-screen handheld** in setup if applicable. For 3DS, use **Options → Controller Setup (3DS)** if your built-in controls don’t map automatically.
 
-If you already have the public 1.3 release, install 1.4 over it without uninstalling to keep your library and saves. The public APK installs separately from older private test builds. Back up saves before removing a test build.
+If you already have public 1.4, install 1.5 over it without uninstalling first. Back up your saves before updating. The public APK installs separately from older private test builds. Back up saves before removing a test build.
 
 ## Controls and shortcuts
 
@@ -89,6 +96,10 @@ These are representative results, **not** a promise that all games work or that 
 For **1.4.0 corresponding source**, open the [1.4.0 release assets](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0#assets), download `HR-OS-Android-1.4.0-Source-Supplement.tar.gz`, and start with its `BUILD.md`. It lists the required archives, including the [1.3.0 base inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0), and explains how to build and sign your own APK. The source set contains applicable licenses, notices, and build scripts. GitHub’s automatically generated source ZIP is not the corresponding source for the APK.
 
 ## Legal and attribution
+
+**1.5.0 corresponding source and notices:** See the [1.5.0 release assets](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.0#assets) and `HR-OS-Android-1.5.0-Source-Supplement.tar.gz` for the version-matched changes, notices, and build instructions, with pinned 1.3 and 1.4 source inputs. See the release notes for FFmpeg attribution and rebuild information.
+
+**PC Games shortcuts:** [DroidDeck](https://droid-deck.dev/), [GameNative](https://github.com/utkarshdalal/GameNative), and [Winlator](https://github.com/brunodev85/winlator) are independent companion apps, not bundled games or PC library integration. HR / OS opens the installed apps or their official download pages; installation and updates remain separate. Their respective developers' licenses and notices apply.
 
 ### Recomps and Xbox 360
 
