@@ -43,7 +43,7 @@ HR / OS includes **16:9, 4:3, and 1:1** background variants where available. It 
 3. Open **HR / OS → Import** and select your games folder. If Android won’t let you select the SD card root, select a folder inside it, such as **Emulation**.
 4. Enable **Dual-screen handheld** in setup if applicable. For 3DS, use **Options → Controller Setup (3DS)** if your built-in controls don’t map automatically.
 
-If you already have public 1.4, install 1.5 over it without uninstalling first. Back up your saves before updating. The public APK installs separately from older private test builds. Back up saves before removing a test build.
+If you already have public 1.4 or 1.5.0, download the latest stable APK and install it over your existing app without uninstalling first. Back up your saves before updating. If the in-app update check does not offer 1.5.5 after the repository rename, use the [GitHub release page](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.5). The public APK installs separately from older private test builds. Back up saves before removing a test build.
 
 ## Controls and shortcuts
 
