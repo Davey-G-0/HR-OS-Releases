@@ -4,14 +4,14 @@
 
 **[Download the latest stable APK](https://github.com/Davey-G-0/HR-OS-Releases/releases/latest)** · [Browse handheld rankings and specs](https://hardwareranked.com/devices) · [Find a handheld for your games](https://hardwareranked.com/games-consoles)
 
-**Current stable: HR / OS 1.5.0.** [See what's new in 1.5](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.0) · [Player Handbook (v1.3 PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)
+**Current stable: HR / OS 1.5.5.** [See the 1.5.5 hotfix](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.5) · [See what's new in 1.5](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.0) · [Player Handbook (v1.3 PDF)](docs/HR-OS-Player-Handbook-v1.3.pdf)
 
 ## 1.5 release highlights
 
 - **RecompLauncher:** Browse the Android recomp catalog with covers and filters from the Recomps shelf. Verified separate port downloads still require Android's installation confirmation.
 - **Menus and controls:** D-pad system selection, L1/R1 shelf switching, supported aspect-ratio options, original Xbox settings, and Xbox 360 session volume/display fit through Android Back.
 - **Library & Artwork:** Rescan Library Preview with live counts and Cancel; Check Emulator Files; Start Fresh and Return to Previous Setup.
-- **PC Games and Component Updates:** Shortcuts to DroidDeck, GameNative and Winlator; bundled components update with HR / OS. For DroidDeck, use the [official website](https://droid-deck.dev/) for downloads if the 1.5.0 shortcut is unavailable.
+- **PC Games and Component Updates:** Shortcuts to DroidDeck, GameNative and Winlator; bundled components update with HR / OS. In 1.5.5, the DroidDeck download and Component Updates links open its [official website](https://droid-deck.dev/).
 
 ## What you can do
 
@@ -96,6 +96,8 @@ These are representative results, **not** a promise that all games work or that 
 For **1.4.0 corresponding source**, open the [1.4.0 release assets](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.4.0#assets), download `HR-OS-Android-1.4.0-Source-Supplement.tar.gz`, and start with its `BUILD.md`. It lists the required archives, including the [1.3.0 base inputs](https://github.com/Davey-G-0/HR-OS-Releases/releases/tag/v1.3.0), and explains how to build and sign your own APK. The source set contains applicable licenses, notices, and build scripts. GitHub’s automatically generated source ZIP is not the corresponding source for the APK.
 
 ## Legal and attribution
+
+**1.5.5 corresponding source and notices:** See the [1.5.5 release assets](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.5#assets) for `HR-OS-Android-1.5.5-Source-Supplement.tar.gz`, build instructions and checksums.
 
 **1.5.0 corresponding source and notices:** See the [1.5.0 release assets](https://github.com/Davey-G-0/HR-OS/releases/tag/v1.5.0#assets) and `HR-OS-Android-1.5.0-Source-Supplement.tar.gz` for the version-matched changes, notices, and build instructions, with pinned 1.3 and 1.4 source inputs. See the release notes for FFmpeg attribution and rebuild information.
 
